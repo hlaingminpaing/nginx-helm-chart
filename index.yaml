@@ -3,12 +3,12 @@ entries:
   mychart:
   - apiVersion: v2
     appVersion: 1.0.0
-    created: "2026-04-30T18:19:42.009396356+07:00"
+    created: "2026-04-30T18:29:33.639680718+07:00"
     description: A Helm chart for Kubernetes
     digest: 7a2280cb5b866c64b1de89a14fca453bef2205657c6ef46f4ea344c0fdb5a8d3
     name: mychart
     type: application
     urls:
-    - https://github.com/hlaingminpaing/nginx-helm-chart.git/mychart-0.1.0.tgz
+    - https://hlaingminpaing.github.io/nginx-helm-chart/mychart-0.1.0.tgz
     version: 0.1.0
-generated: "2026-04-30T18:19:42.004826149+07:00"
+generated: "2026-04-30T18:29:33.633536949+07:00"
